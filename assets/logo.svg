@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="180" viewBox="0 0 820 180" role="img" aria-label="ARA 450 Cúpula — cada sinal, uma estrela">
+  <rect width="820" height="180" fill="#0b1026"/>
+  <g fill="#dfe6ff">
+    <circle cx="60" cy="34" r="1.6" opacity=".8"/><circle cx="150" cy="20" r="1.2" opacity=".6"/>
+    <circle cx="520" cy="28" r="1.5" opacity=".7"/><circle cx="640" cy="18" r="1.2" opacity=".55"/>
+    <circle cx="730" cy="44" r="1.7" opacity=".8"/><circle cx="430" cy="16" r="1.1" opacity=".5"/>
+    <circle cx="770" cy="120" r="1.3" opacity=".6"/><circle cx="96" cy="140" r="1.2" opacity=".5"/>
+  </g>
+  <!-- cúpula de cobre aberta -->
+  <path d="M52 158 L52 118 A56 52 0 0 1 128 74 L146 158 Z" fill="#2c4f45" stroke="#c9a45c" stroke-width="2"/>
+  <path d="M128 74 A56 52 0 0 1 188 118 L188 158 L146 158 Z" fill="#24423a" stroke="#c9a45c" stroke-width="2"/>
+  <path d="M128 74 L146 158" stroke="#05081a" stroke-width="6"/>
+  <g fill="#c9a45c"><circle cx="70" cy="146" r="2.6"/><circle cx="104" cy="146" r="2.6"/><circle cx="168" cy="146" r="2.6"/></g>
+  <!-- telescópio de latão apontado -->
+  <path d="M122 128 L216 44 L234 62 L142 146 Z" fill="#b98f45" stroke="#6e5320" stroke-width="2"/>
+  <circle cx="225" cy="53" r="14" fill="#bcd2ff" stroke="#e8c87e" stroke-width="3.5"/>
+  <circle cx="225" cy="53" r="5.5" fill="#eaf1ff"/>
+  <path d="M128 132 L102 162 M128 132 L152 162" stroke="#8a6a2f" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="128" cy="132" r="8" fill="#2a2113" stroke="#c9a45c" stroke-width="2.5"/>
+  <!-- constelação dos seis sinais -->
+  <path d="M292 62 L368 40 L444 60 L520 38 L596 58 L660 92" fill="none" stroke="#7d8fc9" stroke-width="1.2" stroke-dasharray="4 4" opacity=".8"/>
+  <g fill="#ffe9a8">
+    <circle cx="292" cy="62" r="7"/><circle cx="368" cy="40" r="5.5" fill="#f5c97b"/>
+    <circle cx="444" cy="60" r="7"/><circle cx="520" cy="38" r="7"/>
+    <circle cx="596" cy="58" r="6" fill="#f5c97b"/><circle cx="660" cy="92" r="6" fill="#f5c97b"/>
+  </g>
+  <g stroke="#ffe9a8" stroke-width="1.4" opacity=".85">
+    <path d="M278 62 H306 M292 48 V76"/><path d="M506 38 H534 M520 24 V52"/>
+  </g>
+  <text x="292" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#f2e7c9" letter-spacing="3">ARA 450 · CÚPULA</text>
+  <text x="294" y="154" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#aebadd">cada sinal, uma estrela — saúde do repositório, só com sinais locais</text>
+</svg>
